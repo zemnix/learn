@@ -1,0 +1,16 @@
+### Get all fruits
+GET http://localhost:8000/fruits
+Content-Type: application/json
+
+###
+
+
+### Create a new fruit
+POST http://localhost:8000/fruits
+Content-Type: application/json
+
+{
+  "fruit": "pineapple"
+}
+
+###
